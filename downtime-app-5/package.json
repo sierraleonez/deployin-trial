@@ -1,0 +1,17 @@
+{
+  "name": "downtime-app-5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "deployin trial app — scenario E: failed update (new version passes the build but throws on boot)",
+  "main": "server.js",
+  "scripts": {
+    "build": "node --check server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}
