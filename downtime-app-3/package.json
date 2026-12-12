@@ -1,0 +1,13 @@
+{
+  "name": "downtime-app-3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "deployin trial app — scenario C: failed update (new version crashes on boot)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

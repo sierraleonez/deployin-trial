@@ -1,0 +1,14 @@
+{
+  "name": "downtime-app-2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "deployin trial app — scenario B: failed update (the build breaks on a syntax error)",
+  "main": "server.js",
+  "scripts": {
+    "build": "node --check server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
